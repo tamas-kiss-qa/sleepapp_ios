@@ -1,0 +1,71 @@
+========================================
+  SLEEPAPP — Xcode Setup Instructions
+========================================
+
+STEP 1 — Create new Xcode project
+  - Open Xcode
+  - File → New → Project → iOS → App
+  - Product Name: SleepApp
+  - Interface: SwiftUI
+  - Language: Swift
+  - Storage: None
+  - Testing: None
+  - Click Next → Save
+
+STEP 2 — Delete template files
+  In the Project Navigator (left panel):
+  - Right-click ContentView.swift  → Delete → Move to Trash
+  - Right-click SleepAppApp.swift  → Delete → Move to Trash
+
+STEP 3 — Add our files
+  Right-click the SleepApp folder (yellow icon) → Add Files to "SleepApp"
+  Check: ☑ Copy items if needed
+
+  Add from iOS/ folder:
+    - SleepAppApp.swift
+    - ContentView.swift
+
+  Add from Shared/ folder:
+    - HapticManager.swift
+
+STEP 4 — Set Deployment Target
+  Click the project (blue icon) → Build Settings → Deployment Target: iOS 16.0
+
+STEP 5 — Add App Icon
+  - Click Assets.xcassets → AppIcon
+  - Drag AppIcon_1024.png into the slot
+  - Build: Cmd+B
+
+STEP 6 — Run on device
+  - Connect iPhone via USB
+  - Select your iPhone from the device menu (top bar)
+  - Press Cmd+R
+
+STEP 7 — Trust certificate (first time only)
+  On iPhone: Settings → General → VPN & Device Management
+  → tap your Apple ID → Trust
+
+========================================
+  watchOS (optional, add later)
+========================================
+
+  File → New → Target → watchOS → Watch App
+  Add from watchOS/ folder:
+    - WatchApp.swift
+    - WatchContentView.swift
+  Add Shared/HapticManager.swift to BOTH targets.
+  Deployment Target: watchOS 8.0
+
+========================================
+  App Features
+========================================
+
+  - Starry night sky with animated twinkling stars
+  - Crescent moon
+  - 3 sheep jumping over a fence
+  - Heartbeat-style vibration: 20-110 BPM (default: 48)
+  - Sleep timer: 5 / 10 / 15 / 20 / 30 minutes
+  - Pulse ring animation synced to vibration
+  - watchOS: Digital Crown adjusts BPM
+
+========================================

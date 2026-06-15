@@ -1,0 +1,75 @@
+========================================
+  SLEEPAPP — Telepítési útmutató
+========================================
+
+1. LÉPÉS — Új Xcode projekt létrehozása
+  - Nyisd meg az Xcode-ot
+  - File → New → Project → iOS → App
+  - Product Name: SleepApp
+  - Interface: SwiftUI
+  - Language: Swift
+  - Storage: None  ← fontos!
+  - Testing: None
+  - Kattints Next → mentsd el bárhova
+
+2. LÉPÉS — Template fájlok törlése
+  A bal oldali Project Navigatorban:
+  - Jobb klikk: ContentView.swift  → Delete → Move to Trash
+  - Jobb klikk: SleepAppApp.swift  → Delete → Move to Trash
+
+3. LÉPÉS — Saját fájlok hozzáadása
+  Jobb klikk a sárga SleepApp mappán → Add Files to "SleepApp"
+  Fontos: pipáld be a ☑ Copy items if needed jelölőnégyzetet!
+
+  Az iOS/ mappából add hozzá:
+    - SleepAppApp.swift
+    - ContentView.swift
+
+  A Shared/ mappából add hozzá:
+    - HapticManager.swift
+
+4. LÉPÉS — iOS verzió beállítása
+  Kattints a kék SleepApp projektre (bal panel teteje)
+  → General fül → Deployment Info → Minimum iOS: 16.0
+
+5. LÉPÉS — App ikon hozzáadása
+  - Kattints az Assets.xcassets-re (bal panel)
+  - Kattints az AppIcon-ra
+  - Húzd be az AppIcon_1024.png fájlt a cellába
+
+6. LÉPÉS — Build ellenőrzés
+  - Nyomj Cmd+B (build)
+  - Ha nincs piros hiba, folytathatod
+
+7. LÉPÉS — Telepítés iPhone-ra
+  - Csatlakoztasd az iPhone-t USB-vel
+  - A tetején lévő eszközválasztóban válaszd ki a saját telefonod
+  - Nyomj Cmd+R → Xcode feltölti az appot
+
+8. LÉPÉS — Első indításkor: Tanúsítvány elfogadása
+  Az iPhone-on:
+  Beállítások → Általános → VPN és eszközkezelés
+  → Koppints a saját Apple ID-dra → Megbízhatónak jelölés → Megerősítés
+
+  Ezután megnyílik az app!
+
+========================================
+  MEGJEGYZÉSEK
+========================================
+
+  - Ingyenes Apple ID-val az app 7 napig fut, utána újra fel kell tölteni
+  - Ha van Apple Developer Program előfizetésed ($99/év), ez a korlát megszűnik
+  - A rezgés csak valódi iPhone-on működik (szimulátorban korlátozott)
+
+========================================
+  WATCHOS TELEPÍTÉS (opcionális)
+========================================
+
+  File → New → Target → watchOS → Watch App
+  A watchOS/ mappából add hozzá:
+    - WatchApp.swift
+    - WatchContentView.swift
+  A HapticManager.swift-et add hozzá MINDKÉT targethez (Target Membership)
+  Minimum watchOS verzió: 8.0
+
+========================================

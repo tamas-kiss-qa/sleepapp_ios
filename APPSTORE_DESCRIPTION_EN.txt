@@ -1,0 +1,62 @@
+========================================
+  APP STORE DESCRIPTION — SleepApp
+========================================
+
+SHORT DESCRIPTION (30 characters max — Subtitle)
+  Fall asleep with gentle rhythms
+
+
+FULL DESCRIPTION
+------------------------------------------------------------
+SleepApp helps you fall asleep faster with calming heartbeat-like vibrations that slow your mind and body into restful sleep.
+
+Inspired by the science of rhythmic stimulation, SleepApp pulses your phone like a gentle heartbeat — set it to your preferred rhythm, place it on your chest or pillow, and let the steady beat guide you to sleep.
+
+FEATURES
+
+• Gentle heartbeat vibration
+  Choose any rhythm between 20 and 110 BPM. The default 48 BPM mimics a calm, resting heart rate — perfect for falling asleep.
+
+• Beautiful night scene
+  A tranquil starry sky with a crescent moon and three sheep quietly jumping over a fence. Dim, soothing, and easy on the eyes at night.
+
+• Sleep timer
+  Set the vibration to automatically stop after 5, 10, 15, 20, or 30 minutes — so you don't have to wake up to turn it off.
+
+• Apple Watch support
+  Control BPM directly from your wrist using the Digital Crown. The watch vibrates with a built-in heartbeat pattern.
+
+HOW TO USE
+
+1. Open SleepApp and tap Start
+2. Adjust the BPM slider to your comfort (48 BPM recommended)
+3. Set a sleep timer if desired
+4. Place your phone on your chest or nearby, close your eyes
+5. Let the rhythm carry you to sleep
+
+
+KEYWORDS
+  sleep, relax, calm, heartbeat, vibration, bedtime, insomnia, meditation, breathing, rest
+
+
+CATEGORY
+  Health & Fitness
+
+
+AGE RATING
+  4+
+
+
+PRIVACY
+  SleepApp does not collect, store, or share any personal data.
+  No internet connection required. Works fully offline.
+
+
+SUPPORT URL
+  (add your website or email here)
+
+
+PROMOTIONAL TEXT (170 characters max — shown above description, can change without review)
+  Drift off to sleep with calming heartbeat rhythms. Set your BPM, start the timer, and let SleepApp guide you to restful sleep every night.
+
+========================================
